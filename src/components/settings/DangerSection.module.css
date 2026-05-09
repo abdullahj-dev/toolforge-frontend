@@ -1,0 +1,189 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Warning banner */
+.warningCard {
+  background-color: rgba(248, 113, 113, 0.04) !important;
+  border-color: rgba(248, 113, 113, 0.2) !important;
+}
+
+.warningRow {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.warningIcon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.warningTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--danger);
+  margin-bottom: 6px;
+}
+
+.warningBody {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Delete card header row */
+.deleteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.deleteHeader[data-step='idle'] {
+  margin-bottom: 0;
+}
+
+.deleteHeader[data-step='confirm'],
+.deleteHeader[data-step='final'] {
+  margin-bottom: 24px;
+}
+
+.deleteTitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.deleteDesc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Step panels */
+.stepPanel {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.stepTitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.stepTitle[data-danger='true'] {
+  color: var(--danger);
+}
+
+/* Consequence list */
+.consequenceList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.consequenceItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.consequenceX {
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.consequenceText {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Step 2 form */
+.stepForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+  display: block;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  border-color: var(--accent);
+}
+
+.inputMatch[data-match='none']  { border-color: var(--border); }
+.inputMatch[data-match='true']  { border-color: var(--success); }
+.inputMatch[data-match='false'] { border-color: var(--danger); }
+
+.inputWrap {
+  position: relative;
+}
+
+.inputWithToggle {
+  padding-right: 44px;
+}
+
+.toggleBtn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: var(--text-secondary);
+  padding: 0;
+  line-height: 1;
+}
+
+/* Alert */
+.alert {
+  padding: 10px 14px;
+  background-color: rgba(248, 113, 113, 0.08);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--danger);
+}
+
+/* Button row */
+.btnRow {
+  display: flex;
+  gap: 10px;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--text-secondary);
+}

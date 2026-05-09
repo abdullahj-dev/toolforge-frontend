@@ -1,0 +1,51 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.wrapper[data-full-width='false'] {
+  width: auto;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.field {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.field[data-error='true'] {
+  border-color: var(--danger);
+}
+
+.field:focus {
+  border-color: var(--accent);
+}
+
+.field[data-error='true']:focus {
+  border-color: var(--danger);
+}
+
+textarea.field {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.errorText {
+  font-size: 12px;
+  color: var(--danger);
+}

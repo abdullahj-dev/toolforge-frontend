@@ -1,0 +1,330 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Language / option selector */
+.selectorLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.selectorRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.selectorBtn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.selectorBtn[data-active='true'] {
+  background-color: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* Character / word count row */
+.textFooter {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.charNote {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.charNote[data-warn='true'] {
+  color: var(--danger);
+}
+
+/* Error alert */
+.errorAlert {
+  padding: 10px 14px;
+  background-color: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--danger);
+}
+
+/* Result panel */
+.result {
+  margin-top: 24px;
+}
+
+.resultHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.resultLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.resultBody {
+  padding: 16px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* Model note */
+.modelNote {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 16px;
+  text-align: center;
+}
+
+.modelCode {
+  color: var(--accent);
+}
+
+/* AIToolsPage */
+.pageHeader {
+  margin-bottom: 32px;
+}
+
+.pageTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.pageTitle {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.pageSubtitle {
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.cardLink {
+  text-decoration: none;
+}
+
+.toolCard {
+  height: 100%;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.toolCard:hover {
+  border-color: var(--accent);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.toolIcon {
+  font-size: 32px;
+}
+
+.toolLabel {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.toolDesc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.noteCard {
+  margin-top: 32px;
+  border-color: rgba(129, 140, 248, 0.3) !important;
+  background-color: rgba(129, 140, 248, 0.05) !important;
+}
+
+.noteText {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.noteStrong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Sentiment result card */
+.sentimentCard {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border);
+}
+
+.sentimentCard[data-sentiment='positive'] {
+  background-color: rgba(52, 211, 153, 0.1);
+  border-color: rgba(52, 211, 153, 0.4);
+}
+
+.sentimentCard[data-sentiment='negative'] {
+  background-color: rgba(248, 113, 113, 0.1);
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+.sentimentEmoji {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.sentimentLabel {
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.sentimentCard[data-sentiment='positive'] .sentimentLabel { color: var(--success); }
+.sentimentCard[data-sentiment='negative'] .sentimentLabel { color: var(--danger); }
+
+.sentimentConfidence {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.confidenceTrack {
+  height: 6px;
+  background-color: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.confidenceFill {
+  height: 100%;
+  width: var(--bar-width, 0%);
+  background-color: var(--text-secondary);
+  border-radius: 999px;
+  transition: width 0.5s ease;
+}
+
+.sentimentCard[data-sentiment='positive'] .confidenceFill { background-color: var(--success); }
+.sentimentCard[data-sentiment='negative'] .confidenceFill { background-color: var(--danger); }
+
+/* Keywords */
+.keywordCount {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.keywordEmpty {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.keywordCloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keywordChip {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  border: 1px solid rgba(129, 140, 248, 0.4);
+  background-color: rgba(129, 140, 248, 0.1);
+  color: var(--accent);
+  transition: all 0.15s ease;
+}
+
+.keywordChip:hover {
+  background-color: rgba(129, 140, 248, 0.2);
+}
+
+/* Side-by-side diff (grammar + paraphrase) */
+.diffGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.diffColLabel {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.diffColLabel[data-accent='true'] { color: var(--accent); }
+.diffColLabel[data-success='true'] { color: var(--success); }
+
+.diffBox {
+  padding: 14px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 80px;
+}
+
+.diffBox[data-variant='danger'] {
+  background-color: rgba(248, 113, 113, 0.05);
+  border-color: rgba(248, 113, 113, 0.2);
+}
+
+.diffBox[data-variant='success'] {
+  background-color: rgba(52, 211, 153, 0.05);
+  border-color: rgba(52, 211, 153, 0.2);
+}
+
+.diffBox[data-variant='accent'] {
+  background-color: rgba(129, 140, 248, 0.05);
+  border-color: rgba(129, 140, 248, 0.2);
+}

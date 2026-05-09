@@ -1,0 +1,22 @@
+.wrapper {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.swatch {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background-color: var(--swatch-color);
+  cursor: pointer;
+  padding: 0;
+  transform: scale(1);
+  transition: transform 0.15s ease;
+}
+
+.swatch[data-active='true'] {
+  border-color: var(--accent);
+  transform: scale(1.2);
+}

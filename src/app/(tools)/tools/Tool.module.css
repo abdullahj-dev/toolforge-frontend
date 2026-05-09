@@ -1,0 +1,240 @@
+/* Common layout */
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.innerLg {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Slider */
+.sliderGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sliderLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  display: block;
+}
+
+.slider {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+/* Toggle buttons (password options) */
+.toggleRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.toggleBtn {
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+
+.toggleBtn[data-active='true'] {
+  background-color: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* Error */
+.error {
+  font-size: 13px;
+  color: var(--danger);
+}
+
+/* Result box */
+.resultBox {
+  padding: 16px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.resultBoxSpaced {
+  margin-top: 20px;
+}
+
+.resultLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.resultRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.resultRowSpaced {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.resultCode {
+  flex: 1;
+  font-size: 15px;
+  word-break: break-all;
+  letter-spacing: 0.05em;
+}
+
+.resultCodeAccent {
+  flex: 1;
+  font-size: 14px;
+  color: var(--accent);
+  word-break: break-all;
+}
+
+.resultCodeSmall {
+  font-size: 13px;
+  word-break: break-all;
+  line-height: 1.6;
+}
+
+/* Button row (encode/decode) */
+.btnRow {
+  display: flex;
+  gap: 10px;
+}
+
+/* Color palette */
+.paletteList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.paletteRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.colorSwatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background-color: var(--swatch-color);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.colorInfo {
+  flex: 1;
+}
+
+.colorHex {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.colorRgb {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* Word count stats grid */
+.statsGrid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.statCell {
+  padding: 14px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.statValue {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.statLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* UUID list */
+.uuidList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.uuidRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  gap: 10px;
+}
+
+.uuidCode {
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: var(--text-primary);
+}
+
+/* Save row */
+.saveRow {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.saveInput {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.saveInput:focus {
+  border-color: var(--accent);
+}

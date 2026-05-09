@@ -1,0 +1,51 @@
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sliderGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sliderLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  display: block;
+}
+
+.slider {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.error {
+  font-size: 13px;
+  color: var(--danger);
+}
+
+.uuidList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.uuidRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  gap: 10px;
+}
+
+.uuidCode {
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: var(--text-primary);
+}
